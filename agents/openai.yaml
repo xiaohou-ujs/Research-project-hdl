@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research-project-hdl"
+  short_description: "基于研究材料撰写、逐章完善与修改国家自然科学基金及重点研发项目书"
+  default_prompt: "使用 $research-project-hdl，根据我提供的材料和申报要求，梳理研究主线并按约定范围撰写或修改项目书，重点检查研究内容、方法、试验方案和创新点的对应关系。"
